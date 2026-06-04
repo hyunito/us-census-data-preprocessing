@@ -11,7 +11,7 @@ This project requires a dataset that is not included in the repository.
    ```
 
 2. **Download the dataset:**
-   Run the `acs.py` script to automatically download and process the required dataset (`ACSIncome_2018_US.csv`):
+   Run the `download_dataset.py` script to automatically download and process the required dataset (`ACSIncome_2018_US.csv`):
    ```bash
    python acs.py
    ```
